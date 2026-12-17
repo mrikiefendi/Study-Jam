@@ -3,86 +3,135 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Website Profil Pribadi</title>
+    <meta name="description" content="Profil Efendi, mahasiswa Informatika yang tertarik pada pengembangan aplikasi." />
+    <title>Efendi | Portfolio</title>
     <link rel="stylesheet" href="style.css" />
   </head>
 
-  <body>
-    <!-- Header -->
-    <header>
-      <h1>Website Profil Saya</h1>
-      <p>Belajar HTML dari Dasar</p>
-    </header>
-
-    <!-- Navigasi -->
-    <nav>
-      <ul>
-        <li><a href="#beranda">Beranda</a></li>
-        <li><a href="#profil">Profil</a></li>
+  <body class="portfolio-page">
+    <nav class="topbar" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="Kembali ke beranda">
+        <span class="brand-mark">E</span>
+        <span>EFENDI<span class="brand-dot">.</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a class="active" href="#beranda">Beranda</a></li>
+        <li><a href="#profil">Tentang</a></li>
         <li><a href="#keahlian">Keahlian</a></li>
-        <li><a href="todo.html">To-Do List</a></li>
+        <li><a href="todo.html">To-Do</a></li>
         <li><a href="#kontak">Kontak</a></li>
       </ul>
     </nav>
 
-    <main>
-      <!-- Beranda -->
-      <section id="beranda">
-        <h2>Selamat Datang</h2>
-        <p>Ini adalah website profil pribadi saya.</p>
+    <main class="portfolio-main">
+      <section id="beranda" class="hero section-card">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> AVAILABLE FOR COLLABORATION</p>
+          <h1>Halo, saya <span>Efendi.</span></h1>
+          <p class="hero-lead">
+            Mahasiswa Informatika yang menyukai pemrograman, desain antarmuka,
+            dan membangun solusi digital yang bermanfaat.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#profil">Kenali saya <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="todo.html">Buka To-Do <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="mini-stats" aria-label="Ringkasan keahlian">
+            <div><strong>3+</strong><span>Teknologi</span></div>
+            <div><strong>Inf</strong><span>Informatika</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="image-glow"></div>
+          <img src="sibuk.jpg" alt="Ilustrasi ruang kerja Efendi" />
+          <div class="status-card">
+            <span class="status-icon">✓</span>
+            <div><strong>Siap berkarya</strong><small>Saat ini aktif belajar</small></div>
+          </div>
+          <div class="floating-code">&lt;/&gt;</div>
+        </div>
       </section>
 
-      <!-- Profil -->
-      <section id="profil">
-        <h2>Tentang Saya</h2>
-
-        <img src="sibuk.jpg" alt="Foto profil saya" width="200" />
-
-        <ul class="profil-list">
-          <li><strong>Nama:</strong> Lanjib</li>
-          <li><strong>Jurusan:</strong> Informatika</li>
-        </ul>
+      <section id="profil" class="profile-section section-card">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span>TENTANG SAYA</p>
+          <h2>Mengenal lebih dekat</h2>
+        </div>
+        <div class="profile-grid">
+          <div class="profile-copy">
+            <p>
+              Saya senang belajar hal baru di dunia teknologi, terutama
+              pengembangan aplikasi dan pengelolaan data. Saya percaya proses
+              belajar yang konsisten bisa menghasilkan karya yang berdampak.
+            </p>
+            <ul class="profile-list">
+              <li><span>Nama</span><strong>Efendi</strong></li>
+              <li><span>Program Studi</span><strong>Informatika</strong></li>
+              <li><span>Hobi</span><strong>Voli & Healing</strong></li>
+            </ul>
+          </div>
+          <div class="profile-quote">
+            <span class="quote-mark">“</span>
+            <p>Belajar setiap hari,<br />sedikit demi sedikit jadi hebat.</p>
+          </div>
+        </div>
       </section>
 
-      <!-- Keahlian -->
-      <section id="keahlian">
-        <h2>Keahlian</h2>
-
-        <ul>
-          <li>HTML</li>
-          <li>Python</li>
-          <li>Database</li>
-        </ul>
+      <section id="keahlian" class="skills-section section-card">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span>KEAHLIAN</p>
+          <h2>Teknologi yang dipelajari</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <div class="skill-icon dart-icon">D</div>
+            <div><h3>Dart</h3><p>Mobile & aplikasi</p></div>
+            <span class="skill-arrow">↗</span>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon python-icon">Py</div>
+            <div><h3>Python</h3><p>Logika & data</p></div>
+            <span class="skill-arrow">↗</span>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon database-icon">DB</div>
+            <div><h3>Database</h3><p>Data terstruktur</p></div>
+            <span class="skill-arrow">↗</span>
+          </article>
+        </div>
       </section>
 
-      <!-- Kontak -->
-      <section id="kontak">
-        <h2>Hubungi Saya</h2>
-
-        <form>
-          <label for="nama">Nama:</label>
-          <input type="text" id="nama" name="nama" />
-
-          <br /><br />
-
-          <label for="email">Email:</label>
-          <input type="email" id="email" name="email" />
-
-          <br /><br />
-
-          <label for="pesan">Pesan:</label>
-          <textarea id="pesan" name="pesan"></textarea>
-
-          <br /><br />
-
-          <button type="submit">Kirim Pesan</button>
+      <section id="kontak" class="contact-section section-card">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span>KONTAK</p>
+          <h2>Mulai sebuah percakapan</h2>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <div class="field-row">
+            <div class="field">
+              <label for="nama">Nama</label>
+              <input type="text" id="nama" name="nama" placeholder="Nama kamu" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" placeholder="Tuliskan pesan kamu di sini..." required></textarea>
+          </div>
+          <button class="button button-primary" type="submit">Kirim Pesan <span aria-hidden="true">↗</span></button>
+          <p class="form-status" role="status"></p>
         </form>
       </section>
     </main>
 
-    <!-- Footer -->
     <footer>
-      <p>Copyright &copy; 2026 Website Saya</p>
+      <p>© 2026 Efendi. Dibuat dengan semangat.</p>
     </footer>
 
     <script src="script.js"></script>
