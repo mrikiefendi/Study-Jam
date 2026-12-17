@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Profil Pribadi</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>Website Profil Saya</h1>
+      <p>Belajar HTML dari Dasar</p>
+    </header>
+
+    <!-- Navigasi -->
+    <nav>
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="todo.html">To-Do List</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- Beranda -->
+      <section id="beranda">
+        <h2>Selamat Datang</h2>
+        <p>Ini adalah website profil pribadi saya.</p>
+      </section>
+
+      <!-- Profil -->
+      <section id="profil">
+        <h2>Tentang Saya</h2>
+
+        <img src="sibuk.jpg" alt="Foto profil saya" width="200" />
+
+        <ul class="profil-list">
+          <li><strong>Nama:</strong> Lanjib</li>
+          <li><strong>Jurusan:</strong> Informatika</li>
+        </ul>
+      </section>
+
+      <!-- Keahlian -->
+      <section id="keahlian">
+        <h2>Keahlian</h2>
+
+        <ul>
+          <li>HTML</li>
+          <li>Python</li>
+          <li>Database</li>
+        </ul>
+      </section>
+
+      <!-- Kontak -->
+      <section id="kontak">
+        <h2>Hubungi Saya</h2>
+
+        <form>
+          <label for="nama">Nama:</label>
+          <input type="text" id="nama" name="nama" />
+
+          <br /><br />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" />
+
+          <br /><br />
+
+          <label for="pesan">Pesan:</label>
+          <textarea id="pesan" name="pesan"></textarea>
+
+          <br /><br />
+
+          <button type="submit">Kirim Pesan</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>Copyright &copy; 2026 Website Saya</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
